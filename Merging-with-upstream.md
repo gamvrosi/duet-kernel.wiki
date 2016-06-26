@@ -10,6 +10,10 @@ To merge the master branch with the Linus' repository, go through the following 
 
 2. Configure a remote point to the upstream repository:
 
-`$ git remote add upstream https://github.com/torvalds/linux.git`
+    `$ git remote add upstream https://github.com/torvalds/linux.git`
 
-3.
+3. Sync the master branch:
+
+    `$ git fetch upstream`
+    `$ git checkout master`
+    `$ git merge upstream/master`
