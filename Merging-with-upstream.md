@@ -14,6 +14,6 @@ To merge the master branch with the Linus' repository, go through the following 
 
 3. Sync the master branch:
 
-    `$ git fetch upstream`
-    `$ git checkout master`
-    `$ git merge upstream/master`
+    `$ git fetch upstream
+    $ git checkout master
+    $ git merge upstream/master`
