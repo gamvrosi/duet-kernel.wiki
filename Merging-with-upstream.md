@@ -4,9 +4,9 @@ To merge the master branch with the Linus' repository, go through the following 
 
 1. Check whether a remote point to the upstream repository exists:
 
-`$ git remote -v`
+    `$ git remote -v`
 
-If it does, move to Step 3.
+    If it does, move to Step 3.
 
 2. Configure a remote point to the upstream repository:
 
